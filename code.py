@@ -1,0 +1,1 @@
+print("hello all,love yaa")
